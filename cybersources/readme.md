@@ -150,6 +150,7 @@ If you find this repository helpful, please consider giving it a star! Your supp
 
 | Tools                                                                          | Description                                                                                                                                      |
 | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Dark Radar](https://investigation.darkradar.com/investigate)                  | Search infostealer leak records by domain, email or username, with a free API.                                                                   |
 | [Industries OSINT](https://osint.industries)                                   | Offers a variety of tools for investigating email addresses.                                                                                     |
 | [Epieos](https://epieos.com)                                                   | Analyze and investigate email addresses.                                                                                                         |
 | [ScanIdentity](https://scan.identityguard.com/full)                            | Verify identities and scan for security risks.                                                                                                   |
