@@ -320,6 +320,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 
 | Tools                                                                                                          | Description                                                                    |
 | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| [AI Comment Exporter](https://aicommentexporter.com/instagram-comment-exporter/)                               | Reads and exports comments from a public Instagram post link (first 500 free, full export paid). |
 | [Aware Online: Instagram Search Tool](https://www.aware-online.com/osint-tools/instagram-search-tool)          | Instagram Search Tool                                                          |
 | [Combin](https://www.combin.com)                                                                               | Instagram marketing tool for managing and growing your account.                |
 | [Comment Picker](https://commentpicker.com)                                                                    | Tool for selecting random winners from comments.                               |
