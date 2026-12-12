@@ -167,7 +167,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 
 | **Tool**                                                                           | **Description**                                                              |
 | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| [UserSearch](https://usersearch.org)                                               | Free tool to search usernames on 2000+ websites.                             |
+| [UserSearch](https://usersearch.com/)                                               | Username research with some free searches; full access requires an account and premium data is paid.                             |
 | [CheckUser](https://checkuser.vercel.app/)                                         | Search for usernames across social networks.                                 |
 | [Digital Footprint Check](https://www.digitalfootprintcheck.com/free-checker.html) | Free tool to verify usernames registered on hundreds of sites.               |
 | [IDCrawl](https://www.idcrawl.com/username)                                        | Find usernames on popular social networks.                                   |
