@@ -130,7 +130,7 @@ If you find this repository helpful, please consider giving it a star! Your supp
 | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | [WhatsMyName](https://whatsmyname.app)                                             | Locate usernames across numerous platforms.                                  |
 | [NameCheck](https://www.namecheckr.com)                                            | Check username availability on various websites.                             |
-| [UserSearch](https://usersearch.org)                                               | Free tool to search usernames on 2000+ websites.                             |
+| [UserSearch](https://usersearch.com/)                                               | Username research with some free searches; full access requires an account and premium data is paid.                             |
 | [BlackBird](https://blackbird-osint.herokuapp.com)                                 | Advanced tool for OSINT username searches.                                   |
 | [CheckUser](https://checkuser.vercel.app/)                                         | Search for usernames across social networks.                                 |
 | [Cupidcr4wl](https://github.com/OSINTI4L/cupidcr4wl)                               | Crawls adult content platforms to search for specific usernames.             |
