@@ -506,8 +506,15 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 
 | Tools                                              | Description                                                    |
 | -------------------------------------------------- | -------------------------------------------------------------- |
-| [twtData X Trends Archive](https://twtdata.com/twitter-trends/) | Free archive of past X/Twitter trending lists by country and city, one dated page per day, no account needed. |
+| [twtData X Trends Archive](https://twtdata.com/twitter-trends/) | Archive of past X/Twitter trending lists by country and city, one dated page per day: the past week free, older days with a Trend Archive subscription. |
 | [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) | X/Twitter data platform with 40+ tools, REST, webhooks, and MCP for search, profile research, follower exports, media downloads, and monitoring. |
+
+#### 1.7.11 [↑](#-content) Snapchat
+
+| Tools                                              | Description                                                    |
+| -------------------------------------------------- | -------------------------------------------------------------- |
+| [Snap Map](https://map.snapchat.com/) | Snapchat's own public map of Stories posted by location, useful for event and location checks. |
+| [SnapDataHub](https://snapdatahub.com/) | Look up public Snapchat profiles: subscriber counts, Spotlight performance, engagement and growth data. Also free creator tools (Spotlight earnings estimate, Creator Rewards eligibility). |
 
 
 ## 2. [↑](#-content) Pentesting
