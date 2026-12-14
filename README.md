@@ -506,7 +506,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 
 | Tools                                              | Description                                                    |
 | -------------------------------------------------- | -------------------------------------------------------------- |
-| [twtData X Trends Archive](https://twtdata.com/twitter-trends/) | Free archive of past X/Twitter trending lists by country and city, one dated page per day, no account needed. |
+| [twtData X Trends Archive](https://twtdata.com/twitter-trends/) | Archive of past X/Twitter trending lists by country and city, one dated page per day: the past week free, older days with a Trend Archive subscription. |
 | [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) | X/Twitter data platform with 40+ tools, REST, webhooks, and MCP for search, profile research, follower exports, media downloads, and monitoring. |
 
 
