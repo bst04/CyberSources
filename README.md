@@ -1388,6 +1388,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [Bitcoin Forums Search Engine](https://www.google.com)                                   | Custom Google search engine focused on Bitcoin forums and discussions.              |
 | [Addresschecker.eu](https://www.addresschecker.eu)                                       | Tool for verifying and checking the validity of cryptocurrency addresses.           |
 | [Cryptocurrency Alerting](https://www.cryptocurrencyalerting.com)                        | Real-time customizable price alerts for cryptocurrencies, stocks, and coins.        |
+| [AutoCat Solana Token Scanner](https://autocatsol.com/)                                  | Free Solana token risk check plus a read-only MCP server; no wallet or sign-up.     |
 
 
 ### [↑](#-content) 8.2 Playbooks
