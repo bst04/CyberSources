@@ -1108,6 +1108,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [Psiphon](https://psiphon3.com/es/index.html) | A censorship circumvention solution that provides fast, easy, and open access to the internet. It also explores new areas to protect user privacy and freedom. |
 | [CactusVPN](https://www.cactusvpn.com/es/) | A VPN service designed to protect user privacy and provide secure internet access. |
 | [VPN over DNS](https://vpnoverdns.com/)    | A unique service that tunnels internet traffic through DNS queries to bypass restrictions and enhance privacy. |
+| [Party VPN](https://partyvpn.com) | A WireGuard and AmneziaWG VPN paid only in cryptocurrency and billed by the connected hour, with its own config for each device. |
 
 
 ### [↑](#-content) 5.4 Privacy and Anonymity
