@@ -822,6 +822,7 @@ If you find this repository helpful, please consider giving it a star! Your supp
 | [Redact](https://redact.dev/)             | Delete all you comments, likes... of your social acounts. |
 | [DeleteMe](https://joindeleteme.com/)     | Delete your information on all your accounts.             |
 | [incogni](https://incogni.com/)           | Delete your information of databrokers.                   |
+| [f*ck_data_brokers](https://databrokers.dev/) | Free, open-source local tool that sends and tracks legal data broker deletion and opt-out requests. |
 | [JustDeleteMe](https://justdeleteme.xyz/) | Delete your accounts.                                     |
 
 ### [↑](./#-content) 23. Playbooks

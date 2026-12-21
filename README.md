@@ -1083,6 +1083,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [Redact](https://redact.dev/)             | Delete all you comments, likes... of your social acounts. |
 | [DeleteMe](https://joindeleteme.com/)     | Delete your information on all your accounts.             |
 | [incogni](https://incogni.com/)           | Delete your information of databrokers.                   |
+| [f*ck_data_brokers](https://databrokers.dev/) | Free, open-source local tool that sends and tracks legal data broker deletion and opt-out requests. |
 | [JustDeleteMe](https://justdeleteme.xyz/) | Delete your accounts.                                     |
 | [EverPosted](https://everposted.com/) | Scan your own Facebook, X, Reddit, Google, Discord and ChatGPT data exports in the browser to find old posts worth deleting. Free scan, paid report. |
 
