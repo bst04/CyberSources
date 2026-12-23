@@ -1834,6 +1834,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [Pentesting Academy](https://www.youtube.com/c/PentestingAcademy) | A channel designed for those looking to improve their penetration testing skills through structured courses and tutorials.|
 | [CyberForged](https://www.youtube.com/@cyberforged)| Spanish Channel that talks about cybersecurity and news.|
 | [Talking Sasquach](https://www.youtube.com/channel/UCUoJk48pujh29p8zLsnD5PQ)| We do cybersec tutorials using things like the Flipper Zero, HackRF and more!|
+| [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live) | A live 24/7 cybersecurity news stream covering service outages, data breaches, ransomware claims, new CVEs and CISA alerts in plain language. |
 
 
 
