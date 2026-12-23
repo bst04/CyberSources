@@ -1124,6 +1124,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [Privacy.net](https://privacy.net/analyzer/#accordion) | Evaluation of the information collected by websites.                            |
 | [Cover Your Tracks](https://coveryourtracks.eff.org/)  | Browser privacy test.                                                           |
 | [Do I Leak](https://www.doileak.com/classic.html)       | Test for trackable traffic and data.                                            |
+| [Frame Leak Test](https://frameprivacy.com/leak-test) | Free browser test for DNS, WebRTC, and IPv6 leaks, fingerprinting exposure, and Global Privacy Control, with no account required. |
 | [DeviceInfo.me](https://www.deviceinfo.me/)             | Browser security test.                                                          |
 | [BrowserLeaks](https://browserleaks.com/)               | Testing tools to evaluate security and privacy.                                 |
 | [CleanIP.cc](https://cleanip.cc/) | Free, read-only network path checker for developers running local CLIs: compares browser and terminal egress, IP type, ASN, WebRTC exposure, and timezone alignment. |
