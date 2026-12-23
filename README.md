@@ -365,6 +365,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [trendHERO](https://trendhero.io)                                                                              | Tool for influencer marketing and analytics.                                   |
 | [Webstagram](https://webstagram.org)                                                                           | Instagram web viewer and search tool.                                          |
 | [Flufi](https://flufi.me/)                                                                                     | A tool for exploring public stories, posts, reels, tags, followers, and more.. |
+| [ScrapingRabbit Instagram Profile Viewer](https://scrapingrabbit.com/free-tools/instagram-profile-viewer) | Free web tool showing a public Instagram profile's followers, following, bio, bio links and verified status; no login needed |
 
 #### 1.7.2 [↑](#-content) Linkedin
 
@@ -417,6 +418,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [TubeHi](https://tubehi.com)                                                                                                      | Tool for analyzing TikTok and YouTube content.             | --- |
 | [Vidnice](https://vidnice.com)                                                                                                    | Tool for analyzing TikTok profiles and content.            | --- |
 | [VidQuark](https://vidquark.com/)                                                                                                 | Public TikTok MP4 downloads and MP3 conversion, with file-saving help. | --- |
+| [ScrapingRabbit TikTok Profile Viewer](https://scrapingrabbit.com/free-tools/tiktok-profile-viewer) | Free web tool showing a public TikTok profile's followers, following, total likes, video count and bio; no login needed |
 
 #### 1.7.4 [↑](#-content) OnlyFans
 
@@ -508,6 +510,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | -------------------------------------------------- | -------------------------------------------------------------- |
 | [twtData X Trends Archive](https://twtdata.com/twitter-trends/) | Free archive of past X/Twitter trending lists by country and city, one dated page per day, no account needed. |
 | [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) | X/Twitter data platform with 40+ tools, REST, webhooks, and MCP for search, profile research, follower exports, media downloads, and monitoring. |
+| [ScrapingRabbit Twitter (X) Profile Viewer](https://scrapingrabbit.com/free-tools/twitter-profile-viewer) | Free web tool showing a public X profile's followers, following, bio, join date and 20 latest posts, with CSV download; no X account needed |
 
 
 ## 2. [↑](#-content) Pentesting
