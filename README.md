@@ -158,6 +158,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 |[Breach House](https://Breach.house/)|An Open Crawler about Ransomware leaks, Traditional Breaches, Infostealer packages and Leads into a dark forums, telegram and dark web.|
 |[AboutIntel](https://www.aboutintel.com) |Cybersecurtiy Threat Inteligence platform that helps security and IT teams monitor, filter and prioritases OSINT and threat intelligence.|
 |[The Threat Codex](https://threatcodex.com/) |A website that tracks cybersecurity publications and provides threat summaries for threat actors, malware families, vulnerabilities, and online services.|
+|[SOLAS Intel](https://solasintel.com/zero-days/) |Zero-days and exploited vulnerabilities in priority order (P0 to P3), with their sources, exploitation status, proof of concept and fix.|
 |[Jev Social](https://github.com/socai-io/jev-social) |Jev-guided social research for Instagram, TikTok, and LinkedIn through a local browser, with captured posts, comments, videos, and source-linked reports.|
 
 
