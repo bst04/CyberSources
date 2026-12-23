@@ -216,6 +216,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [ActiveTK.jp](https://activetk.jp)  | Obtain Google account information from a Gmail address, such as name, profile image, and services used. |
 | [Black Kite](https://blackkite.com) | Cybersecurity tool for assessing third-party risks.                                         |
 | [Hudson Rock Cybercrime Intelligence Tools]( https://hudsonrock.com/free-tools/?=cybersources) | Comprehensive tools for cybercrime intelligence and monitoring.                             |
+| [BreachDetect Domain Breach Check](https://breachdetect.net/domain-breach-check) | Free, no-signup count of leaked logins for a company domain across stealer logs and 808 breached databases, with emails masked and passwords withheld. |
 | [Intelltechniques](https://inteltechniques.com) | Collection of OSINT tools for diverse investigations.                                       |
 | [OCCRP Aleph](https://aleph.occrp.org) | Investigative platform for OSINT tools, particularly useful for journalists and activists.        |
 | [Omail](https://omail.io)           | OSINT tool for checking email addresses against multiple online sources.                         |
