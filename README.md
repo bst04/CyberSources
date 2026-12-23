@@ -312,6 +312,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [Reverse Image Search Anywhere](https://reverseimage.app/) | Free Chrome, Edge and Firefox extension for sending a selected page image or captured region to Google Lens, Yandex, Bing and TinEye; also offers a browser-based upload tool. |
 | [Foto Forensics](https://fotoforensics.com/)                                                                                | All the metadata of an image.                                                             |
 | [Exiftool](https://github.com/exiftool/exiftool)     | A terminal based tool for extracting images meta data. |
+| [Priviy Photo Metadata Viewer](https://www.priviy.com/en/metadata-viewer) | Free browser-based EXIF/GPS viewer (JPEG, PNG, HEIC, TIFF, WebP): shows camera, software, capture date and GPS coordinates, and downloads a copy without metadata. The file is processed locally and never uploaded. |
 | [SauceMatch](https://saucematch.com/) | Reverse video search over its own index of adult video (screenshot, GIF or clip to source video, match score 0-100). 18+. |
 
 
