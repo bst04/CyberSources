@@ -518,6 +518,7 @@ If you find this repository helpful, please consider giving it a star! Your supp
 | [Hashtags for Likes](https://www.hashtagsforlikes.co)                                                          | Tool for finding the best hashtags for Instagram.                              |
 | [HypeAuditor](https://hypeauditor.com)                                                                         | Tool for analyzing the authenticity of influencers and their engagement.       |
 | [Iconosquare](http://iconosquare.com)                                                                          | Tool for managing and analyzing Instagram accounts.                            |
+| [iFollowTracker](https://www.ifollowtracker.com)                                                               | Shows who a public Instagram account recently followed, without an Instagram login. |
 | [IGSuperStar](https://igsuperstar.com)                                                                         | Tool for finding Instagram influencers.                                        |
 | [Imgbunk](https://imgbunk.com)                                                                                 | Tool for searching and downloading Instagram photos.                           |
 | [ImgInn](https://imginn.com)                                                                                   | Tool for viewing and downloading Instagram stories anonymously.                |
