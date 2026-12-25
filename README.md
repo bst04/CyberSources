@@ -1133,6 +1133,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [ExtensionBrowser Ulock-Security](https://github.com/MammaniNelsonD/ExtensionBrowser_Ulock-Security_LickShield_AI/tree/main)| Browser extension that acts as your personal guardian against phishing and malicius links. |
 | [anon.li](https://anon.li/)                             | Private email aliases & end-to-end encrypted file sharing (up to 250GB)        |
 | [Spoof Me](https://spoof-me.com/) | Browser extension that switches user agent, language, timezone and screen signals, and flags pages reading fingerprinting APIs. |
+| [RedactMint](https://redactmint.pages.dev) | Free browser-only AI prompt and log PII redactor that sanitizes emails, API keys, JWTs, credit cards, SSNs, CSVs, and .env files locally with zero upload and reversible restore. |
 
 
 
