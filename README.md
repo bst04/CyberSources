@@ -1133,6 +1133,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [ExtensionBrowser Ulock-Security](https://github.com/MammaniNelsonD/ExtensionBrowser_Ulock-Security_LickShield_AI/tree/main)| Browser extension that acts as your personal guardian against phishing and malicius links. |
 | [anon.li](https://anon.li/)                             | Private email aliases & end-to-end encrypted file sharing (up to 250GB)        |
 | [Spoof Me](https://spoof-me.com/) | Browser extension that switches user agent, language, timezone and screen signals, and flags pages reading fingerprinting APIs. |
+| [alexi.sh Browser Fingerprint Test](https://alexi.sh/tools/browser-fingerprint-test) | Free fingerprint check that runs locally in the browser (nothing uploaded): canvas hash, WebGL vendor and renderer, fonts, audio, timezone and 19 signals in total, with what each one reveals. |
 
 
 
