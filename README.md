@@ -341,6 +341,7 @@ Welcome to the **Cybersources**! This project serves as a central hub for a wide
 | [INSSIST](https://chrome.google.com/webstore/detail/inssist-post-stories-dmw/bcocdbombenodlegijagbhdjbifpiijp) | Chrome extension for posting photos and stories on Instagram from desktop.     |
 | [Instagram Crawler](https://github.com/hehpollon/Instagram-Crawler)                                            | Tool for scraping Instagram data.                                              |
 | [Instagram Explorer](https://www.osintcombine.com/instagram-explorer)                                          | Tool for exploring Instagram profiles and posts.                               |
+| [Instagram Keyword Search Scraper](https://apify.com/getascraper/instagram-keyword-search-scraper)             | Searches public Instagram posts and reels by keyword and exports captions, dates, likes and views. No Instagram login. Paid per result on Apify. |
 | [Instagram OSINT](https://github.com/sc1341/InstagramOSINT)                                                    | Open-source intelligence tool for Instagram.                                   |
 | [Instagram Scraper](https://apify.com/jaroslavhejlek/instagram-scraper)                                        | Tool for scraping Instagram posts and profiles.                                |
 | [Instagram Search Tool (Aware Online)](http://www.aware-online.com/en/osint-tools/instagram-search-tool)       | Tool for searching Instagram profiles and posts.                               |
