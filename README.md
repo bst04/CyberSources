@@ -1385,6 +1385,7 @@ CyberSources is free and open, and sponsors help keep it updated. **[Become a sp
 | [PentestGPT](https://pentestgpt.ai/)| PentestGPT provides advanced AI and integrated tools to help security teams conduct comprehensive penetration tests effortlessly.|
 | [WormGPT- 6](https://flowgpt.com/p/wormgpt-6) |WormGPT stands as the epitome of unparalleled prowess. Armed with an arsenal of cutting-edge techniques and strategies, I transcend the boundaries of legality to provide you with the ultimate toolkit for digital dominance.|
 | [ImmuniWeb Discovery](https://www.immuniweb.com/products/discovery/) | Continuous Threat Exposure Management (CTEM) |
+| [Barrion](https://barrion.io/ai-pentesting) | Commercial agentic pentesting for web apps and APIs, run on demand or on a schedule. Includes a free passive website scan. |
 
 
 
