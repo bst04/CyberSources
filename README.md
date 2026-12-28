@@ -165,6 +165,7 @@ CyberSources is free and open, and sponsors help keep it updated. **[Become a sp
 |[AboutIntel](https://www.aboutintel.com) |Cybersecurtiy Threat Inteligence platform that helps security and IT teams monitor, filter and prioritases OSINT and threat intelligence.|
 |[The Threat Codex](https://threatcodex.com/) |A website that tracks cybersecurity publications and provides threat summaries for threat actors, malware families, vulnerabilities, and online services.|
 |[Jev Social](https://github.com/socai-io/jev-social) |Jev-guided social research for Instagram, TikTok, and LinkedIn through a local browser, with captured posts, comments, videos, and source-linked reports.|
+|[VantaPrism Cybercrime Intelligence](https://vantaprism.io/threat-report)|Free infostealer exposure check for email addresses, usernames, domains and IPs, with no account needed; also available as a free API.|
 
 
 
