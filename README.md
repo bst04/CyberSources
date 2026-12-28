@@ -1132,6 +1132,7 @@ CyberSources is free and open, and sponsors help keep it updated. **[Become a sp
 | [Do I Leak](https://www.doileak.com/classic.html)       | Test for trackable traffic and data.                                            |
 | [DeviceInfo.me](https://www.deviceinfo.me/)             | Browser security test.                                                          |
 | [BrowserLeaks](https://browserleaks.com/)               | Testing tools to evaluate security and privacy.                                 |
+| [AnonymFlow WebRTC leak test](https://www.anonymflow.com/en/webrtc-leak-test) | Checks whether WebRTC exposes your real IP behind a VPN, runs in the browser, no signup. |
 | [CleanIP.cc](https://cleanip.cc/) | Free, read-only network path checker for developers running local CLIs: compares browser and terminal egress, IP type, ASN, WebRTC exposure, and timezone alignment. |
 | [AmiUnique](https://amiunique.org/)                     | Study of browser fingerprints.                                                  |
 | [Tresorit](https://tresorit.com/)                       | Secure cloud storage and encryption solution.                                    |
