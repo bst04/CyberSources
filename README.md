@@ -250,6 +250,7 @@ CyberSources is free and open, and sponsors help keep it updated. **[Become a sp
 | [LeakRadar](https://leakradar.io/)|Instant search across 2 B+ plain-text info-stealer credentials; email, domain, metadata queries, monitoring & API|
 | [Have I Been Ransom](https://haveibeenransom.com/)|Because people have the right to know if their data has been leaked. Check if you have been ransomed.|
 | [Opsis](https://useopsis.com/)|Find the accounts linked to an email address, username or domain across 1000+ source modules (reverse email lookup). Freemium.|
+| [OSINT.SX](https://osint.sx/email-lookup)|Find the accounts linked to an email address, with the profile details each site shows. Also phone numbers and usernames. Paid.|
 
 #### 1.4 [↑](#-content) Phone Number Search
 
