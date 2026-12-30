@@ -1182,6 +1182,7 @@ CyberSources is free and open, and sponsors help keep it updated. **[Become a sp
 | --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [WolrdEinnwes](https://world.einnews.com)           | News and search engine tools.                                                                                                                                    |
 | [IT Security Guru](https://www.itsecurityguru.org/) | IT Security Guru is a top resource for the latest cybersecurity news, covering threats, data breaches, and expert insights to help you stay informed and secure. |
+| [Google News Scraper (Apify)](https://apify.com/johnvc/googlenewsapi) | Unofficial Google News search API by keyword, location and time range, with results as JSON. Needs an Apify account.                                             |
 
 ### 6.4 [↑](#-content) Search Engines
 
