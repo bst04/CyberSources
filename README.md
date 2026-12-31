@@ -1157,6 +1157,7 @@ CyberSources is free and open, and sponsors help keep it updated. **[Become a sp
 | [OnionIngestor](https://github.com/danieleperera/OnionIngestor)                                    | Gathers data from Tor hidden services for analysis or intelligence purposes.                                                                                                                |
 | [DumpsterDiver](https://github.com/securing/DumpsterDiver)                                                           | DumpsterDiver is a tool, which can analyze big volumes of data in search of hardcoded secrets like keys (e.g. AWS Access Key, Azure Share Key or SSH keys) or passwords.                                                                                                                        |
 | [Faction](https://github.com/factionsecurity/faction) | Faction is an open-source tool that automates many aspects of manual penetration testing. Faction automates pen-test reports, tracks vulnerabilities, and schedules pen-test assessments. | 
+| [PentestOrbit](https://pentestorbit.runlocaltools.com/) | Browser-local DRAFT penetration test report builder with CVSS 3.1/4.0 scoring, CWE/OWASP categories, evidence screenshots, and PDF/Markdown export; free core edition (MIT) on GitHub, with an optional $29 one-time Pro license. |
 
 ### 6.2 [↑](#-content) Miscellaneous
 
