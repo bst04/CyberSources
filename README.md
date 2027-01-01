@@ -1564,6 +1564,7 @@ CyberSources is free and open, and sponsors help keep it updated. **[Become a sp
 | [Cybersecurity Guide](https://cybersecurityguide.org/)|Find your cybersecurity guide|
 | [CyberLand Sec](https://cyberlandsec.com/)| Web to do free courses, ctf challenges and more about the cybersecurity world.|
 | [LetsDefend](https://letsdefend.io/)|LetsDefend helps you build a blue team career with hands-on experience by investigating real cyber attacks inside a simulated SOC.|
+| [Codelivly](https://codelivly.com/)|Free platform to learn cybersecurity by practice, with guided paths, browser labs and CTF challenges. A free account is needed for the labs.|
 |[CyberEDU](https://cyber-edu.co/)|Gain knowledge, train your team or practice your security skills in the cybersecurity gym for the ethical hackers, offensive and defensive specialists.|
 |[CTI Academy](https://ctiacademy.io/)|A practical Cyber Threat Intelligence Training Platform featuring labs, simulations, and courses in the field of Cyber Threat Intelligence.|
 |[SocRadar University](https://university.socradar.io/)|An online educational platform offering courses for partners, employees, and customers in cybersecurity, digital risk protection, attack surface management, and threat intelligence.|
