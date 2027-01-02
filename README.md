@@ -1676,6 +1676,7 @@ CyberSources is free and open, and sponsors help keep it updated. **[Become a sp
 | [dark-web-osint-tools](https://github.com/apurvsinghgautam/dark-web-osint-tools)        | OSINT Tools for the Dark Web                                |
 | [awesome-bug-bounty](https://github.com/djadmin/awesome-bug-bounty)                     | Awesome list of bug bounty                                  |
 | [awesome-red-team](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming/tree/master) | Awesome Red Team                                            |
+| [awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security)                | Papers, tools and labs for MCP (AI agent tools) security    |
 | [the-hacker-roadmap](https://github.com/sundowndev/hacker-roadmap/tree/master)          | Roadmap for hacker                                          |
 | [the-osint-toolbox](https://github.com/The-Osint-Toolbox/Email-Username-OSINT)          | List of tools for email and username search                 |
 | [programs-for-data-recovery](https://github.com/bst04/programs-for-data-recovery/tree/main) | List of all tools for data recovery |
